@@ -1,0 +1,2 @@
+PS C:\Users\bhair\Downloads\nosql-sim-aiiiii> powershell -Command
+ "cd nosql-sim-ai; npm run dev"
